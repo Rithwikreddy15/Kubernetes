@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Pod
+
+metadata:
+  name: hellok8-pod
+  labels:
+    project: hellok8
+
+spec:
+  containers:
+    - name: hellok8-container
+      image: rithwikreddy751/kubeimage:image1
+      ports:
+        - containerPort: 8000

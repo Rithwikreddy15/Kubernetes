@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: k8deployment-service
+
+spec:
+  selector:
+    project: k8deployment
+
+  ports:
+    - protocol: TCP
+      port: 8080    #internal service port inside cluster
+      targetPort: 9000    #actual container or application port, flask app listens here
+      nodePort: 30001     #browser port
+
+  type: NodePort

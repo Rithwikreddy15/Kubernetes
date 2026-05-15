@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Pod
+
+metadata:
+  name: k8deployment-pod
+  labels:
+    project: k8deployment
+
+spec:
+  containers:
+    - name: k8deployment-container
+      image: rithwikreddy751/k8deployment:image1
+      ports:
+        - containerPort: 9000   #actual a

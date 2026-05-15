@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Pod
+
+metadata:
+  name: web-pod
+  labels:
+    project: webkuber
+
+spec:
+  containers:
+    - name: web-container
+      image: rithwikreddy751/webkuber:image2
+      ports:
+        - containerPort: 9000   #actual application port, flask app listens here
